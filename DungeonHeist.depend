@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1796796719 source:d:\algorithm project\dungeonheist\main.c
+	"raylib.h"
+	<stdio.h>
+	<stdlib.h>
+	<stdbool.h>
+	<limits.h>
+	<string.h>
+	<time.h>
+	<math.h>
+
